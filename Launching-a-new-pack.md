@@ -83,6 +83,10 @@ If your PC has sufficient RAM, you can try further testing the pack by connectin
 
 Requires SSH access to Tsugumi.
 
+### Update the Git repository in ~/builder
+
+Navigate to the ~/builder directory, and run `git pull` to get the latest commits. If the new pack is still on a branch, run `git switch <branch name>` to switch to it.
+
 ### Clean up the prior pack
 
 For a main pack, go to ~/erisia. For an incognito pack, got to ~/incognito.
