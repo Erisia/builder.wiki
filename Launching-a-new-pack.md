@@ -96,7 +96,7 @@ Ensure that a snapshot was taken of the last pack which used this directory. If 
 
 ### Perform the initial launch to generate files
 
-Open a new tmux session with `tmux new -s e35`, choosing a session name that matches what was set in `default.nix`. Run `../builder/update-and-start.sh`, and follow the instructions from the local testing section above to perform the initial launch. Once the server is fully up, type `stop` followed by <ENTER> in the terminal to stop the server.
+Open a new tmux session with `tmux new -s e35`, choosing a session name that matches what was set in `default.nix`. Run `../builder/update-and-start.sh`, and follow the instructions from the local testing section above to perform the initial launch. Once the server is fully up, type `stop` followed by pressing ENTER in the terminal to stop the server.
 
 ### Update Discord configuration
 
