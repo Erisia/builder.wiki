@@ -89,7 +89,7 @@ Navigate to the ~/builder directory, and run `git pull` to get the latest commit
 
 ### Clean up the prior pack
 
-For a main pack, go to ~/erisia. For an incognito pack, got to ~/incognito.
+For a main pack, go to ~/erisia. For an incognito pack, go to ~/incognito.
 
 Ensure that a snapshot was taken of the last pack which used this directory. If a snapshot was made, you can continue with deleting the old server files. Clear out all of the files in this directory, with a few exceptions:
 * `dynmap/`: This directory is bind-mounted from a separate ZFS dataset with snapshotting disabled, so it cannot be deleted. Instead, delete all files inside of the directory.
